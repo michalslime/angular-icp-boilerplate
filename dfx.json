@@ -1,0 +1,26 @@
+{
+  "canisters": {
+    "angular-icp-boilerplate-backend": {
+      "main": "src/angular-icp-boilerplate-backend/main.mo",
+      "type": "motoko"
+    },
+    "angular-icp-boilerplate-frontend": {
+      "dependencies": [
+        "angular-icp-boilerplate-backend"
+      ],
+      "source": [
+        "src/angular-icp-boilerplate-frontend/dist"
+      ],
+      "type": "assets",
+      "workspace": "angular-icp-boilerplate-frontend"
+    }
+  },
+  "defaults": {
+    "build": {
+      "args": "",
+      "packtool": ""
+    }
+  },
+  "output_env_file": ".env",
+  "version": 1
+}
