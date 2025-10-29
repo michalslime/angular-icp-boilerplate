@@ -9,16 +9,14 @@
         "angular-icp-boilerplate-backend"
       ],
       "source": [
-        "src/angular-icp-boilerplate-frontend/dist"
+        "src/angular-icp-boilerplate-frontend/dist/angular-icp-boilerplate-frontend/browser"
       ],
-      "type": "assets",
-      "workspace": "angular-icp-boilerplate-frontend"
+      "type": "assets"
     }
   },
   "defaults": {
     "build": {
-      "args": "",
-      "packtool": ""
+      "output": "dist"
     }
   },
   "output_env_file": ".env",
